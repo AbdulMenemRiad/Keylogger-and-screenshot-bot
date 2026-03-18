@@ -1,0 +1,2 @@
+Educational Telemetry & Monitoring Tool
+This project demonstrates asynchronous API interactions, global OS hardware hooking, and concurrent processing in Python. It is built strictly for educational purposes to understand system-level monitoring.
